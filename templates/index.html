@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz cumpleaños, Evelin 💛</title>
+    <link rel="icon"
+      type="image/png"
+      href="{{ url_for('static', filename='favicon.png') }}">
+
+    <!-- Tipografías -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Fondo -->
+
+    <div class="background-hearts"></div>
+
+    <!-- ====================================================== -->
+    <!-- PORTADA -->
+    <!-- ====================================================== -->
+
+    <section id="inicio" class="hero">
+
+        <img
+            src="{{ url_for('static', filename='img/snoopy.png') }}"
+            class="snoopy"
+            alt="Snoopy">
+
+        <h1>
+
+            Feliz cumpleaños
+
+            <br>
+
+            Evelin 💛
+
+        </h1>
+
+        <p class="subtitle">
+
+            Hoy quiero regalarte un pequeño rincón hecho solamente para ti.
+
+        </p>
+
+        <div id="countdown"></div>
+
+        <p class="scroll-text">
+
+            Esperando el gran momento...
+
+        </p>
+
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- FELICITACIÓN -->
+    <!-- ====================================================== -->
+
+    <section id="cumple" class="hidden">
+
+        <div class="cumple-content">
+
+            <h2>
+
+                Feliz cumpleaños
+
+                <br>
+
+                mi amor 💛
+
+            </h2>
+
+            <p>
+
+                Espero que esta pequeña sorpresa consiga sacarte una sonrisa.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- GALERÍA -->
+    <!-- ====================================================== -->
+
+    <section id="galeria" class="hidden">
+
+        <div class="polaroids">
+
+    <div class="polaroid foto1">
+
+        <img src="{{ url_for('static', filename='img/foto1.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto2">
+
+        <img src="{{ url_for('static', filename='img/foto2.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto3">
+
+        <img src="{{ url_for('static', filename='img/foto3.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto4">
+
+        <img src="{{ url_for('static', filename='img/foto4.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto5">
+
+        <img src="{{ url_for('static', filename='img/foto5.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto6">
+
+        <img src="{{ url_for('static', filename='img/foto6.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto7">
+
+        <img src="{{ url_for('static', filename='img/foto7.jpg') }}" class="foto">
+
+    </div>
+
+    <div class="polaroid foto8">
+
+        <img src="{{ url_for('static', filename='img/foto8.jpg') }}" class="foto">
+
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- CARTA -->
+    <!-- ====================================================== -->
+
+    <section id="carta" class="hidden">
+
+        <div class="papel">
+
+            <h3>
+
+                Para ti 💛
+
+            </h3>
+
+            <div id="textoCarta">
+                <span id="cursor">|</span>
+            </div>
+
+            <div id="firma" class="firma"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- FINAL -->
+    <!-- ====================================================== -->
+
+    <section id="final" class="hidden">
+
+    <div class="final-content">
+
+        <img
+            src="{{ url_for('static', filename='img/snoopy.png') }}"
+            class="snoopy-final"
+            id="snoopyFinal"
+            alt="Snoopy">
+
+        <h2 id="mensajeFinal">
+
+            Gracias por compartir tu vida conmigo 
+            <span class="corazon-final">❤️</span>
+
+        </h2>
+
+        <p>
+
+            Te quiero muchísimo.
+
+        </p>
+
+    </div>
+    <div id="ultimoMensaje" class="hidden">
+
+    <p>
+
+       Espero que esta pequeña sorpresa te haya sacado una sonrisa.
+
+    </p>
+
+    <span>
+
+        Te quiero. 💛
+
+    </span>
+
+</div>
+
+</section>
+
+<!-- ====================================================== -->
+<!-- EASTER EGG -->
+<!-- ====================================================== -->
+
+<div id="easterEgg" class="hidden">
+
+    <div class="easter-card">
+
+        <h2>🐶</h2>
+
+        <h3>Has encontrado mi pequeño secreto 💛</h3>
+
+        <p>
+
+            Si has llegado hasta aquí...
+
+            <br><br>
+
+            Quería decirte una cosa más.
+
+            <br><br>
+
+            Gracias por cada sonrisa.
+
+            Gracias por cada abrazo.
+
+            Gracias por hacerme tan feliz.
+
+            <br><br>
+
+            Ojalá este sea solamente uno de los muchísimos cumpleaños que podamos celebrar juntos.
+
+            <br><br>
+
+            Te quiero muchísimo.
+
+            💛
+
+        </p>
+
+        <button id="cerrarEgg">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- Audio -->
+
+    <audio id="musica">
+
+        <source
+            src="{{ url_for('static', filename='musica.mp3') }}"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- Confeti -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.4/dist/confetti.browser.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
