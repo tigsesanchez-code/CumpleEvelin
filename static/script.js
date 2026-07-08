@@ -38,7 +38,7 @@ let clicksSnoopy = 0;
 
 // FECHA REAL
 
-const FECHA = Date.now() + 10000;
+const FECHA = new Date("July 9, 2026 00:00:00").getTime();
 
 const VELOCIDAD = 35;
 
