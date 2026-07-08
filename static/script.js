@@ -38,7 +38,7 @@ let clicksSnoopy = 0;
 
 // FECHA REAL
 
-const FECHA = new Date("July 9, 2026 00:00:00").getTime();
+const FECHA = Date.now() + 10000;
 
 const VELOCIDAD = 35;
 
@@ -51,11 +51,11 @@ const ESPERA_ENTRE_FOTOS = 1300;
 // CARTA
 // ======================================
 
-const CARTA = `Querida Evelin,
+const CARTA = `Hola Evelin, mi amor
 
 Hoy quería regalarte algo diferente.
 
-No algo comprado.
+No algo que pudieses comprar.
 
 Sino un pequeño rincón hecho solamente para ti.
 
@@ -65,11 +65,17 @@ Gracias por aparecer en mi vida.
 
 Gracias por hacer que incluso los días normales se conviertan en recuerdos preciosos.
 
-Ojalá este sea solamente uno de los muchísimos cumpleaños que podamos celebrar juntos.
+Ojalá este sea el primero de los muchísimos cumpleaños que podamos celebrar juntos.
 
 Nunca dejes de sonreír.
 
-Porque tu sonrisa siempre consigue alegrarme el día.
+Porque tu sonrisa es mi motor para seguir dia a dia
+
+A pesar de que mis actitudes a veces.
+
+Nunca olvides que siempre te voy a querer con todo el alma.
+
+Y que espero pasar toda mi vida contigo.
 
 Feliz cumpleaños, mi amor.
 
